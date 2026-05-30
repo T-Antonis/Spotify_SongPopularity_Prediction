@@ -1,0 +1,8 @@
+[project]
+name = "spotify-song-popularity-prediction"
+version = "0.1.0"
+description = "Machine learning project for predicting Spotify song popularity."
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["src"]
